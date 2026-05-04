@@ -1,0 +1,5 @@
+.venv/
+replay.html
+__pycache__/
+*.pyc
+*.tar.gz
